@@ -13,13 +13,13 @@ QVD is an open source VDI (Virtual Desktop Infrastructure) solution for Linux, d
 
 ## Repositories
 
-- [qvd-client-qt](https://github.com/theqvd/qvd-client-qt): the QVD client (Qt). Packages for Ubuntu 22.04, 24.04 and 26.04, Rocky Linux / RHEL 9 and 10, and macOS (Apple silicon, signed and notarized).
+- [qvd-client-qt](https://github.com/theqvd/qvd-client-qt): the QVD client (Qt). Packages for Ubuntu 22.04, 24.04 and 26.04, Rocky Linux / RHEL 9 and 10, macOS (Apple silicon, signed and notarized) and Windows 64 bit (signed MSI installers and portable version).
 - [homebrew-qvd](https://github.com/theqvd/homebrew-qvd): Homebrew tap for the macOS client.
 - [theqvd](https://github.com/theqvd/theqvd): source code of the QVD 4.x server, client libraries and WAT.
 
 ## Supported platforms
 
-- **Client:** Linux (Ubuntu 22.04 / 24.04 / 26.04, Rocky Linux and RHEL 9 / 10), macOS 13 or later on Apple silicon.
+- **Client:** Linux (Ubuntu 22.04 / 24.04 / 26.04, Rocky Linux and RHEL 9 / 10), macOS 13 or later on Apple silicon, Windows 64 bit.
 - **Server:** Rocky Linux and RHEL 8 / 9 / 10, Ubuntu 22.04 / 24.04.
 
 ## License and support
